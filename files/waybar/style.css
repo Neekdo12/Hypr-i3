@@ -1,0 +1,82 @@
+@import 'colors/gruvbox-material.css';
+
+* {
+    all: unset;
+    font-family: "Iosevka Nerd Font Propo", monospace;
+}
+
+window#waybar {
+    background-color: @bg0;
+    color: @fg;
+    /* border-radius: 0 0 10px 10px; */
+}
+
+#workspaces {
+    /* min-width: 100px; */
+    /* font-size: 0.4rem; */
+    /* padding: 2px 4px; */
+    margin: 4px 0;
+    /* border-radius: 99px; */
+}
+
+#workspaces button {
+    border: 1px solid @bg3;
+    /* outline-width: 5px; */
+    /* outline-color: green; */
+    background-color: @bg4;
+    /* color: transparent; */
+    padding: 0px 5px;
+    /* border-radius: 99px; */
+    margin: 0 0px;
+    min-height: 1rem;
+}
+
+#workspaces button.active {
+    /* min-width: 1.2rem; */
+    font-weight: 800;
+    /* transition: all 100ms ease-in-out; */
+    transition: none;
+    background-color: @blue;
+}
+
+#clock {
+    margin: 0;
+    /* margin-right: 12; */
+    /* font-weight: 900; */
+    /* font-size: 1.12rem; */
+}
+
+.modules-left {
+    margin-left: 12px;
+}
+
+.modules-right {
+    margin-right: 12px;
+}
+
+#network {
+    /* font-weight: 900; */
+    /* font-size: 1rem; */
+    margin: 0;
+    /* margin-right: 12; */
+}
+
+#pulseaudio {
+    /* margin-right: 12px; */
+}
+
+#battery {
+    /* margin-right: 12px; */
+}
+
+#disk {
+    /* margin-right: 12px; */
+}
+
+#memory {
+    /* margin-right: 12px; */
+}
+
+#cpu {
+    /* margin-right: 12px; */
+}

@@ -1,0 +1,116 @@
+{
+    "layer": "up",
+    "position": "bottom",
+
+    "modules-left": [
+        "hyprland/workspaces"
+    ],
+    "modules-center": [
+        
+    ],
+    "modules-right": [
+        "network",
+        "custom/pipe",
+        "battery",
+        "custom/pipe",
+        "cpu",
+        "custom/pipe",
+        "memory",
+        "custom/pipe",
+        "disk",
+        "custom/pipe",
+        "pulseaudio",
+        "custom/pipe",
+        "clock",
+    ],
+    "pulseaudio": {
+        "format": "VOL:{volume}%",
+        "format-bluetooth": "VOL:{volume}",
+        "format-muted": "VOL:{volume}X",
+        "scroll-step": 1,
+        "ignored-sinks": ["Easy Effects Sink"]
+    },
+    "battery": {
+        "interval": 1,
+        "format": "{icon} {capacity}%",
+        "format-icons": {
+            "default": [
+                "󰂎",
+                "󰁺",
+                "󰁻",
+                "󰁼",
+                "󰁽",
+                "󰁾",
+                "󰁿",
+                "󰂀",
+                "󰂁",
+                "󰂂",
+                "󰁹"
+            ],
+            "charging": [
+                "󰢟",
+                "󰢜",
+                "󰂆",
+                "󰂇",
+                "󰂈",
+                "󰢝",
+                "󰂉",
+                "󰢞",
+                "󰂊",
+                "󰂋",
+                "󰂅"
+            ]
+        }
+    },
+    "clock": {
+     "interval": 10,
+      "format": "{:%d.%m. %H:%M}",
+    },
+
+    "clock#right": {
+      "interval": 10,
+      "format": "{:%}",
+    },
+    "hyprland/workspaces": {
+        "format": "{icon}",
+        "format-icons": {
+            "1": "1",
+            "2": "2",
+            "3": "3",
+            "4": "4",
+            "5": "5"
+        }
+    },
+    "network": {
+        "interface": "wlan0",
+        "format": "{ifname}",
+        "format-wifi": " {essid}",
+        "format-ethernet": "{ipaddr}/{cidr} 󰊗",
+        "format-disconnected": "No network", //An empty format will hide the module.
+        "tooltip-format": "{ifname} via {gwaddr} 󰊗",
+        "tooltip-format-wifi": "{essid} ({signalStrength}%) ",
+        "tooltip-format-ethernet": "{ifname} ",
+        "tooltip-format-disconnected": "Disconnected",
+        "max-length": 50,
+        "on-click": "kitty -e nmtui"
+    },
+    "disk": {
+        "interval": 30,
+        "unit": "GB",
+        "path": "/",
+        "format": "DISK:{specific_free:0.0f}G/{specific_total:0.0f}G",
+    },
+    "memory": {
+        "interval": 30,
+        "format": "RAM:{used:0.1f}G/{total:0.1f}G"
+    },
+    "cpu": {
+        "interval": 10,
+        "format": "CPU:{usage}%",
+        "max-length": 10
+    },
+    "custom/pipe": {
+        "format": " | ",
+        "tooltip": false
+    }
+}

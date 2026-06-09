@@ -29,6 +29,10 @@ hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen())
 hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd("/home/kubik/.config/waybar/scripts/launch.sh"))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("firefox"))
 
+hl.bind("PRINT", hl.dsp.exec_cmd("hyprshot -m region --raw | ~/.local/bin/satty-screenshot --filename -"))
+hl.bind("SHIFT + PRINT", hl.dsp.exec_cmd("hyprshot -m output -m eDP-1 --raw | ~/.local/bin/satty-screenshot --filename -"))
+hl.bind(mainMod .. " + PRINT", hl.dsp.exec_cmd("hyprshot -m window --raw | ~/.local/bin/satty-screenshot --filename -"))
+
 hl.bind(mainMod .. " + R", function()
     resize = not resize
 end)

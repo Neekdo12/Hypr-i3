@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-yay -S hyprland waybar kitty zsh rofi yazi thunar --needed
+yay -S hyprland waybar kitty zsh rofi yazi thunar hyprshot satty --needed
 
 mv -r ~/.config/hypr ./bak/hypr
 mv -r ~/.config/waybar ./bak/waybar

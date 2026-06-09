@@ -38,3 +38,11 @@ hl.window_rule({
 
     no_focus = true,
 })
+
+hl.window_rule({
+    match = { class = "^(com.gabm.satty)$" },
+    float = true,
+    monitor = "cursor",
+    center = true,
+    size = {"(monitor_w*0.5)", "(monitor_h*0.5)"}
+})
